@@ -3,5 +3,3 @@ data/*.csv
 *.dump
 __pycache__/
 .pytest_cache/
-PUSH_INSTRUCTIONS.md
-deliverable/
