@@ -27,5 +27,5 @@ Add `--help` to any command.
 | 1 | Keab Engidawork | setup, CLI, roles, restore | tests/test_access.py |
 | 2 | Guta Teshome | schema, import | tests/test_import.py |
 | 3 | Elohe Fikadu | history, comparison, materialized view, plan | tests/test_history.py |
-| 4 | Mahilet Degarege | changes, coverage, group rule | tests/test_changes.py, tests/test_rule.py |
-| 5 | Mikiyas KIdane | review workflow, audit, concurrency | tests/test_review.py |
+| 4 | Mahilet Degarage | changes, coverage, group rule | tests/test_changes.py, tests/test_rule.py |
+| 5 | Mikiyas Kidane | review workflow, audit, concurrency | tests/test_review.py |
